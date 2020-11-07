@@ -1,5 +1,9 @@
 Welcome to the v2ray wiki!
 https://github.com/233boy/v2ray.wiki.git
+
+https://github.com/233boy/v2ray.wiki.git
+
+
 这里收集一下本人网站所撰写的文章，因为域名老是被墙，换来换去的，现在直接在WIKI备份一下，不怕看不到了。
 
 资助V2Ray
